@@ -50,7 +50,8 @@ Related to : #23, #44
 ```
 
 ### 참조 사이트
-[참조 사이트](https://velog.io/@wkdgus7113/git-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+[git 커밋 컨벤션
+](https://velog.io/@wkdgus7113/git-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # 브랜치 컨벤션
 > {그 브랜치에서 하는 작업}/{이름 이니셜}/{기능의 간단한 제목}/{이슈 번호: optional}
