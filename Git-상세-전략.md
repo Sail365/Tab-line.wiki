@@ -73,6 +73,7 @@ feat/ksd/makeDrawing/#33
 ```
 ## 본문
 pr 템플릿에 따라 작성
+아래는 pr 템플릿에 있는 내용
 ### Summary
 이번 pr에 변경한 사항을 요약해서 작성
 
